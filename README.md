@@ -2,15 +2,13 @@
 
 CS2 Resolution Switcher es una herramienta ligera y eficiente diseñada específicamente para jugadores de Counter-Strike 2. Permite cambiar automáticamente la resolución de tu pantalla y la intensidad de los colores (Vibrance/Gamma) **solo cuando el juego está abierto**, restaurando tu escritorio a la normalidad al cerrarlo o minimizarlo.
 
-Olvídate de jugar en 4:3 estirado y tener que sufrir un escritorio deformado o colores saturados al navegar por internet.
+Olvidate de que se te bugueen la resolución. Esta es la solución.
 
 ## Características Principales
 
 - **Cambio Automático de Resolución**: Juega en tu resolución competitiva favorita (ej. 1280x960 4:3) y vuelve a tu resolución nativa (ej. 1920x1080) automáticamente.
 - **Integración Vibrance (Color/Gamma)**: Aumenta la saturación de los colores de forma nativa a través de la API de Windows cuando juegas para mejorar la visibilidad, sin depender de drivers de NVIDIA o AMD.
-- **Soporte Multi-Idioma (i18n)**: Disponible en Español, Inglés, Francés y Portugués.
 - **Modo Silencioso**: Puede configurarse para arrancar automáticamente con Windows e iniciar minimizado en la bandeja del sistema.
-- **Notificaciones OSD**: HUD de notificaciones sin bordes que te avisa de forma elegante cuando la resolución se ha aplicado con éxito.
 - **Modo de Prueba Seguro**: Prueba tu configuración de pantalla de manera segura con una ventana que evita que te quedes atrapado en una resolución no soportada.
 
 ## Instalación
