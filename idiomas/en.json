@@ -1,0 +1,55 @@
+{
+    "lang_name": "English",
+    "tab_main": "Main",
+    "tab_vibrance": "Vibrance",
+    "tab_config": "Settings",
+    "tab_about": "About",
+
+    "group_status": "System Status",
+    "lbl_cs2_title": "Counter-Strike 2:",
+    "lbl_status_stopped": "Stopped",
+    "lbl_status_running": "Running",
+    
+    "group_cs2_config": "CS2 Resolution Configuration",
+    "lbl_monitor": "Monitor:",
+    "lbl_format": "Format:",
+    "lbl_res": "Resolution:",
+    "lbl_hz": "Refresh Rate (Hz):",
+    
+    "btn_test_res": "Test CS2 Resolution",
+    "btn_end_test": "End Test",
+    "lbl_applying": "Applying...",
+    "lbl_test_applied": "CS2 Resolution Applied\n(Test Mode)",
+    "lbl_test_title": "Test Mode Active",
+
+    "group_vibrance": "Digital Vibrance / Gamma",
+    "lbl_intensity": "Intensity Level (Gamma)",
+    "btn_apply_vibrance": "Apply Settings",
+    "btn_restore_vibrance": "Restore Color",
+    "lbl_warning_vibrance": "Note: These values are applied when CS2 starts and restored on exit.",
+
+    "group_system": "System Settings",
+    "chk_autostart": "Start with Windows",
+    "chk_minimized": "Start Minimized",
+    "lbl_language": "Idioma / Language",
+    "lbl_restart_required": "* Requires application restart",
+    "btn_save_config": "Save Settings",
+
+    "about_title": "About CS2 Res Switcher",
+    "about_version": "Version 1.0",
+    "about_author": "Author: FabriCTD",
+    "btn_website": "Website (fabrictd.com)",
+    "btn_github": "GitHub",
+    "btn_bug": "Report a Bug",
+
+    "tray_show_hide": "Show / Hide",
+    "tray_exit": "Exit",
+    "tray_tooltip": "CS2 Res Switcher - Waiting",
+    
+    "osd_applied": "CS2 Res Switcher\nApplied successfully",
+    "osd_restored": "CS2 Res Switcher\nRestored",
+
+    "prompt_lang_title": "Idioma / Language",
+    "prompt_lang_desc": "Selecciona tu idioma / Select your language:",
+    "prompt_lang_btn": "OK"
+}

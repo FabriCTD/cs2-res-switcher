@@ -1,0 +1,55 @@
+{
+    "lang_name": "Español",
+    "tab_main": "Principal",
+    "tab_vibrance": "Vibrance",
+    "tab_config": "Configuración",
+    "tab_about": "Acerca de",
+
+    "group_status": "Estado del Sistema",
+    "lbl_cs2_title": "Counter-Strike 2:",
+    "lbl_status_stopped": "Detenido",
+    "lbl_status_running": "Ejecutándose",
+    
+    "group_cs2_config": "Configuración de Resolución para CS2",
+    "lbl_monitor": "Monitor:",
+    "lbl_format": "Formato:",
+    "lbl_res": "Resolución:",
+    "lbl_hz": "Frecuencia (Hz):",
+    
+    "btn_test_res": "Probar Resolución CS2",
+    "btn_end_test": "Finalizar Prueba",
+    "lbl_applying": "Aplicando...",
+    "lbl_test_applied": "Resolución de CS2 Aplicada\n(Modo Prueba)",
+    "lbl_test_title": "Modo de Prueba Activo",
+
+    "group_vibrance": "Vibrance Digital / Gama",
+    "lbl_intensity": "Nivel de Intensidad (Gama)",
+    "btn_apply_vibrance": "Aplicar Configuración",
+    "btn_restore_vibrance": "Restaurar Color",
+    "lbl_warning_vibrance": "Nota: Estos valores se aplican al abrir CS2 y se restauran al salir.",
+
+    "group_system": "Configuración del Sistema",
+    "chk_autostart": "Iniciar con Windows",
+    "chk_minimized": "Iniciar Minimizado",
+    "lbl_language": "Idioma / Language",
+    "lbl_restart_required": "* Requiere reiniciar la aplicación",
+    "btn_save_config": "Guardar Configuración",
+
+    "about_title": "CS2 Resolution Switcher",
+    "about_version": "Versión 1.0",
+    "about_author": "Autor: FabriCTD",
+    "btn_website": "Sitio Web (fabrictd.com)",
+    "btn_github": "GitHub",
+    "btn_bug": "Reportar un Bug",
+
+    "tray_show_hide": "Mostrar / Ocultar",
+    "tray_exit": "Salir",
+    "tray_tooltip": "CS2 Res Switcher - En espera",
+    
+    "osd_applied": "CS2 Res Switcher\nAplicado correctamente",
+    "osd_restored": "CS2 Res Switcher\nRestaurado",
+
+    "prompt_lang_title": "Idioma / Language",
+    "prompt_lang_desc": "Selecciona tu idioma / Select your language:",
+    "prompt_lang_btn": "Aceptar"
+}

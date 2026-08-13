@@ -1,0 +1,55 @@
+{
+    "lang_name": "Français",
+    "tab_main": "Principal",
+    "tab_vibrance": "Vibrance",
+    "tab_config": "Paramètres",
+    "tab_about": "À propos",
+
+    "group_status": "État du Système",
+    "lbl_cs2_title": "Counter-Strike 2:",
+    "lbl_status_stopped": "Arrêté",
+    "lbl_status_running": "En cours",
+    
+    "group_cs2_config": "Configuration de la résolution CS2",
+    "lbl_monitor": "Écran:",
+    "lbl_format": "Format:",
+    "lbl_res": "Résolution:",
+    "lbl_hz": "Fréquence (Hz):",
+    
+    "btn_test_res": "Tester la résolution CS2",
+    "btn_end_test": "Terminer le test",
+    "lbl_applying": "Application...",
+    "lbl_test_applied": "Résolution CS2 appliquée\n(Mode test)",
+    "lbl_test_title": "Mode test actif",
+
+    "group_vibrance": "Éclat Numérique / Gamma",
+    "lbl_intensity": "Niveau d'intensité (Gamma)",
+    "btn_apply_vibrance": "Appliquer les paramètres",
+    "btn_restore_vibrance": "Restaurer les couleurs",
+    "lbl_warning_vibrance": "Remarque : Ces valeurs sont appliquées au lancement de CS2 et restaurées à la fermeture.",
+
+    "group_system": "Paramètres du système",
+    "chk_autostart": "Démarrer avec Windows",
+    "chk_minimized": "Démarrer réduit",
+    "lbl_language": "Idioma / Language",
+    "lbl_restart_required": "* Nécessite le redémarrage de l'application",
+    "btn_save_config": "Enregistrer les paramètres",
+
+    "about_title": "À propos de CS2 Res Switcher",
+    "about_version": "Version 1.0",
+    "about_author": "Auteur : FabriCTD",
+    "btn_website": "Site Web (fabrictd.com)",
+    "btn_github": "GitHub",
+    "btn_bug": "Signaler un bug",
+
+    "tray_show_hide": "Afficher / Masquer",
+    "tray_exit": "Quitter",
+    "tray_tooltip": "CS2 Res Switcher - En attente",
+    
+    "osd_applied": "CS2 Res Switcher\nAppliqué avec succès",
+    "osd_restored": "CS2 Res Switcher\nRestauré",
+
+    "prompt_lang_title": "Idioma / Language",
+    "prompt_lang_desc": "Selecciona tu idioma / Select your language:",
+    "prompt_lang_btn": "OK"
+}
